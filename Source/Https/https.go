@@ -44,7 +44,7 @@ func NewHTTPSServer(port int) *HTTPSServer {
 }
 
 func (s *HTTPSServer) LoadServerData() error {
-	file, err := os.Open("VallenSetting/server_data.php")
+	file, err := os.Open("Setting/server_data.php")
 	if err != nil {
 		return s.createDefaultConfig()
 	}
@@ -112,7 +112,7 @@ func (s *HTTPSServer) createDefaultConfig() error {
 		s.serverData.Meta,
 	)
 
-	return os.WriteFile("VallenSetting/server_data.php", []byte(content), 0644)
+	return os.WriteFile("Setting/server_data.php", []byte(content), 0644)
 }
 
 func (s *HTTPSServer) buildResponse() string {
@@ -150,8 +150,8 @@ func (s *HTTPSServer) Start() error {
 		return fmt.Errorf("failed to load server data: %w", err)
 	}
 
-	certFile := "VallenSetting/resources/ctx/server.crt"
-	keyFile := "VallenSetting/resources/ctx/server.key"
+	certFile := "Setting/resources/ctx/server.crt"
+	keyFile := "Setting/resources/ctx/server.key"
 
 	cert, err := tls.LoadX509KeyPair(certFile, keyFile)
 	if err != nil {
