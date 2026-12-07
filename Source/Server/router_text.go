@@ -9,11 +9,11 @@ import (
 	"log"
 	"strings"
 
-	events "gtps/VallenSource/VallenEvents"
-	friends "gtps/VallenSource/VallenFriends"
-	items "gtps/VallenSource/VallenItems"
-	store "gtps/VallenSource/VallenStore"
-	wardrobe "gtps/VallenSource/VallenWardrobe"
+	events "gtps/Source/Events"
+	friends "gtps/Source/Friends"
+	items "gtps/Source/Items"
+	store "gtps/Source/Store"
+	wardrobe "gtps/Source/Wardrobe"
 )
 
 // ─────────────────────────────────────────────
