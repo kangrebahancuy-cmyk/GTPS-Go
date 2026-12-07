@@ -21,13 +21,13 @@ import (
 	"time"
 	"unsafe"
 
-	config "gtps/VallenSource/VallenConfig"
-	database "gtps/VallenSource/VallenDatabase"
-	dungeon "gtps/VallenSource/VallenDungeon"
-	ghostjar "gtps/VallenSource/VallenGhostJar"
-	player "gtps/VallenSource/VallenPlayer"
-	variant "gtps/VallenSource/VallenVariant"
-	world "gtps/VallenSource/VallenWorld"
+	config "gtps/Source/Config"
+	database "gtps/Source/Database"
+	dungeon "gtps/Source/Dungeon"
+	ghostjar "gtps/Source/GhostJar"
+	player "gtps/Source/Player"
+	variant "gtps/Source/Variant"
+	world "gtps/Source/World"
 
 )
 
