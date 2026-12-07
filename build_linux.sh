@@ -44,6 +44,6 @@ export GOOS=linux
 export GOARCH=amd64
 # This workspace is intentionally usable outside a Git checkout.  Disable Go's
 # optional VCS stamp so `go build` does not fail after querying git status.
-go build -buildvcs=false -v -o "$SCRIPT_DIR/gtps-vallen" "$SCRIPT_DIR"
+go build -buildvcs=false -v -o "$SCRIPT_DIR/gtps-go" "$SCRIPT_DIR"
 
-echo "BUILD SUCCESS: $SCRIPT_DIR/gtps-vallen"
+echo "BUILD SUCCESS: $SCRIPT_DIR/gtps-go"
