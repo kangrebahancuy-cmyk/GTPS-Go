@@ -6,11 +6,11 @@ import (
 	"strings"
 	"time"
 
-	vallenctx "gtps/VallenSource/VallenContext"
-	dialog "gtps/VallenSource/VallenDialog"
-	items "gtps/VallenSource/VallenItems"
-	player "gtps/VallenSource/VallenPlayer"
-	variant "gtps/VallenSource/VallenVariant"
+	vallenctx "gtps/Source/Context"
+	dialog "gtps/Source/Dialog"
+	items "gtps/Source/Items"
+	player "gtps/Source/Player"
+	variant "gtps/Source/Variant"
 )
 
 // ─────────────────────────────────────────────────────────────────────────────
