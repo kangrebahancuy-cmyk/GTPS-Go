@@ -1,8 +1,7 @@
 {
-  "server_name": "VALLEN GTPS",
+  "server_name": "GTPS GO",
   "owners": [
-    "VALLEN",
-    "Vallennow"
+    "CHANGE_ME"
   ],
   "default_role": 0,
   "enable_registration": true,
