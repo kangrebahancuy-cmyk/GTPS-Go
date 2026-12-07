@@ -13,8 +13,8 @@ import (
 	"strings"
 	"unsafe"
 
-	player "gtps/VallenSource/VallenPlayer"
-	variant "gtps/VallenSource/VallenVariant"
+	player "gtps/Source/Player"
+	variant "gtps/Source/Variant"
 )
 
 const maxTileActionDistance = 3 // tiles; normal punch/place range is two tiles.
@@ -235,7 +235,7 @@ func addRecentWorld(p *player.Player, name string) {
 // getPublicHost membaca host publik dari server_data.php.
 // Jika tidak ditemukan, fallback ke "127.0.0.1".
 func (s *Server) getPublicHost() string {
-	data, err := os.ReadFile("VallenSetting/server_data.php")
+	data, err := os.ReadFile("Setting/server_data.php")
 	if err == nil {
 		lines := strings.Split(string(data), "\n")
 		for _, line := range lines {
