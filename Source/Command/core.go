@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	role "gtps/VallenSource/VallenRole"
+	role "gtps/Source/Role"
 )
 
 // Permission levels
