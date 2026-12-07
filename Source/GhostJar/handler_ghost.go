@@ -1,7 +1,7 @@
 package ghostjar
 
 import (
-	vallenctx "gtps/VallenSource/VallenContext"
+	vallenctx "gtps/Source/Context"
 )
 
 // ─────────────────────────────────────────────────────────────────────────────
