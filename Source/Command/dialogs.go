@@ -5,10 +5,10 @@ import (
 	"strconv"
 	"strings"
 
-	"gtps/VallenSource/VallenConfig"
-	dialog "gtps/VallenSource/VallenDialog"
-	items "gtps/VallenSource/VallenItems"
-	role "gtps/VallenSource/VallenRole"
+	"gtps/Source/Config"
+	dialog "gtps/Source/Dialog"
+	items "gtps/Source/Items"
+	role "gtps/Source/Role"
 )
 
 // ─────────────────────────────────────────────
