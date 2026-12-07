@@ -6,13 +6,13 @@ import (
 	"os/signal"
 	"syscall"
 
-	"gtps/GTPSSource/GTPSConfig"
-	"gtps/GTPSSource/GTPSDatabase"
-	"gtps/GTPSSource/GTPSHttps"
-	"gtps/GTPSSource/GTPSItems"
-	"gtps/GTPSSource/GTPSServer"
-	"gtps/GTPSSource/GTPSStore"
-	ui "gtps/GTPSSource/GTPSUI"
+	"gtps/Source/Config"
+	"gtps/Source/Database"
+	"gtps/Source/Https"
+	"gtps/Source/Items"
+	"gtps/Source/Server"
+	"gtps/Source/Store"
+	ui "gtps/Source/UI"
 )
 
 func main() {
@@ -53,7 +53,7 @@ func main() {
 		}
 		log.Printf("[Items] Loaded: %d items (hash: %d)", len(itemDB.Items), itemDB.Hash)
 
-		store.LoadStore("GTPSSetting/resources/store.txt")
+		store.LoadStore("Setting/resources/store.txt")
 
 		var dbErr error
 		db, dbErr = database.NewJSONDatabase("./database")
