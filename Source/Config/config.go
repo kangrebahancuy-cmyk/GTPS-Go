@@ -180,8 +180,8 @@ func Load() (*Config, error) {
 		Setting: defaultSetting(),
 	}
 
-	// ── 1. Baca VallenSetting/env untuk HOST / PORT ──────────────────────────────────
-	if file, err := os.Open("VallenSetting/env"); err == nil {
+	// ── 1. Baca Setting/env untuk HOST / PORT ──────────────────────────────────
+	if file, err := os.Open("Setting/env"); err == nil {
 		scanner := bufio.NewScanner(file)
 		for scanner.Scan() {
 			line := strings.TrimSpace(scanner.Text())
@@ -210,7 +210,7 @@ func Load() (*Config, error) {
 	}
 
 	// ── 2. Baca setting.json — merge di atas defaults ───────────────────
-	settingPath := "VallenSetting/setting.json"
+	settingPath := "Setting/setting.json"
 	if data, err := os.ReadFile(settingPath); err == nil {
 		var s Setting
 		if err := json.Unmarshal(data, &s); err == nil {
