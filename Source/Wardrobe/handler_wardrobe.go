@@ -1,8 +1,8 @@
 package wardrobe
 
 import (
-	vallenctx "gtps/VallenSource/VallenContext"
-	variant "gtps/VallenSource/VallenVariant"
+	vallenctx "gtps/Source/Context"
+	variant "gtps/Source/Variant"
 )
 
 // ─────────────────────────────────────────────────────────────────────────────
