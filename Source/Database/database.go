@@ -9,8 +9,8 @@ import (
 	"strings"
 	"sync"
 
-	"gtps/VallenSource/VallenPlayer"
-	"gtps/VallenSource/VallenWorld"
+	"gtps/Source/Player"
+	"gtps/Source/World"
 )
 
 type JSONDatabase struct {
