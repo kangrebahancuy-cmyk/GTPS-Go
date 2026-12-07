@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	player "gtps/VallenSource/VallenPlayer"
+	player "gtps/Source/Player"
 )
 
 // Ctx adalah konteks eksekusi command gaya "code malas"
