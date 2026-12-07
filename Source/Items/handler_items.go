@@ -7,9 +7,9 @@ import (
 	"math/rand"
 	"strings"
 
-	vallenctx "gtps/VallenSource/VallenContext"
-	variant "gtps/VallenSource/VallenVariant"
-	world "gtps/VallenSource/VallenWorld"
+	vallenctx "gtps/Source/Context"
+	variant "gtps/Source/Variant"
+	world "gtps/Source/World"
 )
 
 const maxFavoriteItems = 20
