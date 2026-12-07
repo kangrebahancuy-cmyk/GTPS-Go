@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"strings"
 
-	vallenctx "gtps/VallenSource/VallenContext"
-	items "gtps/VallenSource/VallenItems"
-	player "gtps/VallenSource/VallenPlayer"
-	variant "gtps/VallenSource/VallenVariant"
+	vallenctx "gtps/Source/Context"
+	items "gtps/Source/Items"
+	player "gtps/Source/Player"
+	variant "gtps/Source/Variant"
 )
 
 // ─────────────────────────────────────────────────────────────────────────────
