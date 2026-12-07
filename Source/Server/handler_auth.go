@@ -11,9 +11,9 @@ import (
 	"log"
 	"strings"
 
-	player "gtps/VallenSource/VallenPlayer"
-	role "gtps/VallenSource/VallenRole"
-	variant "gtps/VallenSource/VallenVariant"
+	player "gtps/Source/Player"
+	role "gtps/Source/Role"
+	variant "gtps/Source/Variant"
 )
 
 // ─────────────────────────────────────────────
