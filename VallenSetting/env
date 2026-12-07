@@ -1,6 +1,5 @@
-# VALLEN GTPS - Server Configuration
-# Edit host and port here. For game settings, use: VallenSetting/setting.json
+# GTPS Go server configuration
+# Edit host and port here. Game settings are stored in the server settings JSON.
 
 SERVER_HOST=0.0.0.0
 SERVER_PORT=17091
-
