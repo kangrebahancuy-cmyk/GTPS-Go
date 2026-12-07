@@ -3,7 +3,7 @@ package server
 import (
 	"fmt"
 
-	player "gtps/VallenSource/VallenPlayer"
+	player "gtps/Source/Player"
 )
 
 // avatarSpawnFields returns the established text fields used by OnSpawn.
