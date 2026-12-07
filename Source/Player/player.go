@@ -3,7 +3,7 @@ package player
 import (
 	"strings"
 
-	"gtps/VallenSource/VallenRole"
+	"gtps/Source/Role"
 )
 
 const (
