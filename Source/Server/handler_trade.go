@@ -12,9 +12,9 @@ import (
 	"strings"
 	"time"
 
-	"gtps/VallenSource/VallenDialog"
-	"gtps/VallenSource/VallenItems"
-	"gtps/VallenSource/VallenVariant"
+	"gtps/Source/Dialog"
+	"gtps/Source/Items"
+	"gtps/Source/Variant"
 )
 
 // TradeItem mewakili satu item dalam tawaran barter
