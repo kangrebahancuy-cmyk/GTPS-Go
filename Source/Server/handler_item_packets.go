@@ -10,9 +10,9 @@ import (
 	"encoding/binary"
 	"fmt"
 
-	items "gtps/VallenSource/VallenItems"
-	variant "gtps/VallenSource/VallenVariant"
-	world "gtps/VallenSource/VallenWorld"
+	items "gtps/Source/Items"
+	variant "gtps/Source/Variant"
+	world "gtps/Source/World"
 )
 
 // ─────────────────────────────────────────────────────────────────────────────
