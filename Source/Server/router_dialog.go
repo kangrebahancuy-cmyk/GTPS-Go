@@ -12,15 +12,15 @@ import (
 	"strings"
 	"time"
 
-	command "gtps/VallenSource/VallenCommand"
-	events "gtps/VallenSource/VallenEvents"
-	friends "gtps/VallenSource/VallenFriends"
-	items "gtps/VallenSource/VallenItems"
-	player "gtps/VallenSource/VallenPlayer"
-	role "gtps/VallenSource/VallenRole"
-	variant "gtps/VallenSource/VallenVariant"
-	wardrobe "gtps/VallenSource/VallenWardrobe"
-	world "gtps/VallenSource/VallenWorld"
+	command "gtps/Source/Command"
+	events "gtps/Source/Events"
+	friends "gtps/Source/Friends"
+	items "gtps/Source/Items"
+	player "gtps/Source/Player"
+	role "gtps/Source/Role"
+	variant "gtps/Source/Variant"
+	wardrobe "gtps/Source/Wardrobe"
+	world "gtps/Source/World"
 )
 
 // ─────────────────────────────────────────────
