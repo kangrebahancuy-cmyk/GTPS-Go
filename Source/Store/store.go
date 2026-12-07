@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"strings"
 
-	items "gtps/VallenSource/VallenItems"
+	items "gtps/Source/Items"
 )
 
 // ─────────────────────────────────────────────
