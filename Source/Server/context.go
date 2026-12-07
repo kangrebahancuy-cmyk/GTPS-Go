@@ -11,10 +11,10 @@ import (
 	"strconv"
 	"strings"
 
-	vallenctx "gtps/VallenSource/VallenContext"
-	player "gtps/VallenSource/VallenPlayer"
-	variant "gtps/VallenSource/VallenVariant"
-	world "gtps/VallenSource/VallenWorld"
+	vallenctx "gtps/Source/Context"
+	player "gtps/Source/Player"
+	variant "gtps/Source/Variant"
+	world "gtps/Source/World"
 )
 
 // ─────────────────────────────────────────────────────────────────────────────
