@@ -12,9 +12,9 @@ import (
 	"strings"
 	"time"
 
-	role "gtps/VallenSource/VallenRole"
-	variant "gtps/VallenSource/VallenVariant"
-	world "gtps/VallenSource/VallenWorld"
+	role "gtps/Source/Role"
+	variant "gtps/Source/Variant"
+	world "gtps/Source/World"
 )
 
 // ─────────────────────────────────────────────
