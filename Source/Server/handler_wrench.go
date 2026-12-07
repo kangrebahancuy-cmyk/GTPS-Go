@@ -12,11 +12,11 @@ import (
 	"strings"
 	"time"
 
-	dialog "gtps/VallenSource/VallenDialog"
-	items "gtps/VallenSource/VallenItems"
-	player "gtps/VallenSource/VallenPlayer"
-	role "gtps/VallenSource/VallenRole"
-	wardrobe "gtps/VallenSource/VallenWardrobe"
+	dialog "gtps/Source/Dialog"
+	items "gtps/Source/Items"
+	player "gtps/Source/Player"
+	role "gtps/Source/Role"
+	wardrobe "gtps/Source/Wardrobe"
 )
 
 // ─────────────────────────────────────────────
