@@ -56,7 +56,7 @@ func main() {
 		store.LoadStore("VallenSetting/resources/store.txt")
 
 		var dbErr error
-		db, dbErr = database.NewJSONDatabase("./databasevallen")
+		db, dbErr = database.NewJSONDatabase("./database")
 		if dbErr != nil {
 			log.Fatalf("Failed to load database: %v", dbErr)
 		}
