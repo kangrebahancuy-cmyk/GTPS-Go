@@ -9,8 +9,8 @@ import (
 	"fmt"
 	"log"
 
-	dungeon "gtps/VallenSource/VallenDungeon"
-	variant "gtps/VallenSource/VallenVariant"
+	dungeon "gtps/Source/Dungeon"
+	variant "gtps/Source/Variant"
 )
 
 func (s *Server) handleDungeonMenu(peer *C.ENetPeer, state *peerState) {
