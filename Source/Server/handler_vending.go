@@ -10,10 +10,10 @@ import (
 	"strconv"
 	"strings"
 
-	"gtps/VallenSource/VallenDialog"
-	"gtps/VallenSource/VallenItems"
-	"gtps/VallenSource/VallenVariant"
-	"gtps/VallenSource/VallenWorld"
+	"gtps/Source/Dialog"
+	"gtps/Source/Items"
+	"gtps/Source/Variant"
+	"gtps/Source/World"
 )
 
 func isVendingItem(id int) bool {
