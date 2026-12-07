@@ -9,7 +9,7 @@ import "C"
 import (
 	"encoding/binary"
 
-	player "gtps/VallenSource/VallenPlayer"
+	player "gtps/Source/Player"
 )
 
 // ─────────────────────────────────────────────
