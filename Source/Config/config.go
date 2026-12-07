@@ -95,8 +95,8 @@ type Config struct {
 
 func defaultSetting() Setting {
 	return Setting{
-		ServerName:         "VALLEN GTPS",
-		Owners:             []string{"VALLEN", "ADMIN"},
+		ServerName:         "GTPS GO",
+		Owners:             []string{"CHANGE_ME"},
 		DefaultRole:        0,
 		EnableRegistration: true,
 		MaxPlayers:         1024,
