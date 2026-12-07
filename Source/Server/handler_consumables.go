@@ -10,10 +10,10 @@ import (
 	"strings"
 	"time"
 
-	dialog "gtps/VallenSource/VallenDialog"
-	"gtps/VallenSource/VallenRole"
-	"gtps/VallenSource/VallenVariant"
-	"gtps/VallenSource/VallenWorld"
+	dialog "gtps/Source/Dialog"
+	"gtps/Source/Role"
+	"gtps/Source/Variant"
+	"gtps/Source/World"
 )
 
 func isConsumableItem(id int) bool {
