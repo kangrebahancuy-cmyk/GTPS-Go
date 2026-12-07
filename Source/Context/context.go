@@ -5,9 +5,9 @@ import (
 	"strconv"
 	"strings"
 
-	player "gtps/VallenSource/VallenPlayer"
-	variant "gtps/VallenSource/VallenVariant"
-	world "gtps/VallenSource/VallenWorld"
+	player "gtps/Source/Player"
+	variant "gtps/Source/Variant"
+	world "gtps/Source/World"
 )
 
 // ─────────────────────────────────────────────────────────────────────────────
