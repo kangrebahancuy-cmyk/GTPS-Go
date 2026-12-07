@@ -10,10 +10,10 @@ import (
 	"log"
 	"strings"
 
-	command "gtps/VallenSource/VallenCommand"
-	player "gtps/VallenSource/VallenPlayer"
-	role "gtps/VallenSource/VallenRole"
-	variant "gtps/VallenSource/VallenVariant"
+	command "gtps/Source/Command"
+	player "gtps/Source/Player"
+	role "gtps/Source/Role"
+	variant "gtps/Source/Variant"
 )
 
 // ─────────────────────────────────────────────
