@@ -13,12 +13,12 @@ import (
 	"strings"
 	"time"
 
-	dialog "gtps/VallenSource/VallenDialog"
-	ghostjar "gtps/VallenSource/VallenGhostJar"
-	items "gtps/VallenSource/VallenItems"
-	role "gtps/VallenSource/VallenRole"
-	variant "gtps/VallenSource/VallenVariant"
-	world "gtps/VallenSource/VallenWorld"
+	dialog "gtps/Source/Dialog"
+	ghostjar "gtps/Source/GhostJar"
+	items "gtps/Source/Items"
+	role "gtps/Source/Role"
+	variant "gtps/Source/Variant"
+	world "gtps/Source/World"
 )
 
 // ─────────────────────────────────────────────
