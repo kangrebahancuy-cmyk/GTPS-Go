@@ -8,8 +8,8 @@ import "C"
 import (
 	"strconv"
 
-	items "gtps/VallenSource/VallenItems"
-	variant "gtps/VallenSource/VallenVariant"
+	items "gtps/Source/Items"
+	variant "gtps/Source/Variant"
 )
 
 // handleSetSkin persists the color selected by the client and refreshes the
