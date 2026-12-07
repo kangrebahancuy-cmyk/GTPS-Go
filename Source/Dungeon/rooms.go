@@ -3,7 +3,7 @@ package dungeon
 import (
 	"fmt"
 
-	world "gtps/VallenSource/VallenWorld"
+	world "gtps/Source/World"
 )
 
 const (
