@@ -11,10 +11,10 @@ import (
 	"strings"
 	"time"
 
-	dialog "gtps/VallenSource/VallenDialog"
-	items "gtps/VallenSource/VallenItems"
-	role "gtps/VallenSource/VallenRole"
-	world "gtps/VallenSource/VallenWorld"
+	dialog "gtps/Source/Dialog"
+	items "gtps/Source/Items"
+	role "gtps/Source/Role"
+	world "gtps/Source/World"
 )
 
 func isDonationItem(id int) bool {
